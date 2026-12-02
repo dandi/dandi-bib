@@ -12253,3 +12253,26 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
+TY  - DATA
+T1  - Accuracy contour plots and impedance spectra of a SIROF ultramicroelectrode array for neural stimulation
+AU  - Eluagu, Cynthia
+DO  - 10.48324/DANDI.002102/0.261202.0314
+UR  - https://dandiarchive.org/dandiset/002102/0.261202.0314
+AB  - This dataset contains electrochemical impedance spectroscopy (EIS) measurements used to construct accuracy contour plots, which define the usable impedance and frequency range of an EIS measurement system. Measurements were taken on a Gamry Reference 600+ potentiostat, both on its own and when connected to a silicon-based ultramicroelectrode array for neural stimulation. These data support the manuscript "Accuracy Contour Plots to Assess the Usable Frequency Range for Neural Stimulation Devices" (Eluagu, Dong, Cogan, Otto, Orazem; submitted to Journal of Neural Engineering).
+
+Device: The custom 4-shank array (Otto/Orazem G2 design, fabricated by NeuroNexus) is built on a 15 µm silicon substrate with an amorphous silicon carbide (a-SiC) dielectric. Its electrode sites are coated with sputtered iridium oxide film (SIROF) and come in three sizes: 5 µm diameter (20 µm²), 10 µm diameter (80 µm²) and 4000 µm². The device also has built-in terminated traces, used to measure the high-impedance limit (open circuit), and looped traces, used to measure the low-impedance limit (closed circuit).
+
+Contents:
+- Gamry Reference 600+ with 0.6 m cables alone, in air: open-lead measurement (potentiostatic, 50 mV rms) and shorted-lead measurement (galvanostatic, 400 mA rms).
+- G2 device connected through a custom junction box with a Tucker-Davis Technologies (TDT) Zif-Clip connector: terminal and loop traces, each measured in air and in phosphate-buffered saline (PBS).
+- G2 device connected through a NeuroNexus connector: terminal and loop traces, each measured in air and in PBS.
+
+Methods: Spectra were recorded from 1 MHz to 10 mHz at 10 points per decade. Most device measurements used a 25 mV rms perturbation. Exceptions were the terminal measurement in air through the NeuroNexus connector (50 mV rms) and the loop measurement in air through the NeuroNexus connector, which used Gamry's Hybrid EIS mode because of current-range limitations. Device measurements used a three-electrode cell with an Ag|AgCl reference electrode and a platinum-mesh counter electrode. All measurements were made inside a grounded Faraday cage. The PBS contained 0.01 M phosphate buffer, 0.0027 M KCl and 0.137 M NaCl, at pH 7.45 and 25 °C.
+
+The manuscript analyzed the data with the measurement model program (Watson & Orazem) to assess stochastic error structure and consistency with the Kramers–Kronig relations.
+
+Funding: NIH U01 grant 1U01NS126052-01.
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
