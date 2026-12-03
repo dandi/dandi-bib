@@ -3883,6 +3883,37 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Probing subthreshold dynamics of hippocampal neurons by pulsed optogenetics
+AU  - Valero, Manuel
+AU  - Zutshi, Ipshita
+AU  - Yoon, Euisik
+AU  - Buzsáki, György
+DO  - 10.48324/DANDI.000568/0.261203.0131
+UR  - https://dandiarchive.org/dandiset/000568/0.261203.0131
+AB  - Understanding how excitatory (E) and inhibitory (I) inputs are integrated by neurons requires monitoring their subthreshold behavior. We probed the subthreshold dynamics using optogenetic depolarizing pulses in hippocampal neuronal assemblies in freely moving mice. Excitability decreased during sharp- wave ripples coupled with increased I. In contrast to this “negative gain,” optogenetic probing showed increased within-field excitability in place cells by weakening I and unmasked stable place fields in initially non–place cells. Neuronal assemblies active during sharp-wave ripples in the home cage predicted spatial overlap and sequences of place fields of both place cells and unmasked preexisting place fields of non–place cells during track running. Thus, indirect probing of subthreshold dynamics in neuronal populations permits the disclosing of preexisting assemblies and modes of neuronal operations.
+
+This dataset holds 27 recording sessions from four mice: fCamk1 (8 sessions), fCamk2 (3), fCamk3 (11) and fCamk5 (5). The sessions were chosen by the lab for this dataset. The paper's unit counts (966 classified units, 822 putative pyramidal cells and 144 putative interneurons) come from the fCamk1 and fCamk3 sessions. The fCamk2 and fCamk5 sessions are further recordings from the same experiment, and their units do not enter those counts.
+
+Each session follows the blocks of the paper's Fig. S7D: a home-cage baseline, home-cage stimulation, the linear maze, post-track stimulation and a post-track baseline. Every fCamk3 and fCamk5 session then continues with a second half after an injection, with its own home-cage, stimulation and maze blocks: 100 ul of DMSO in 7 sessions and 100 ul of CNO (5 mg/kg) in 9. The paper does not analyse these blocks. In each file the epochs table names them (behavioral_paradigm CNOPre to CNOPost, or DMSOPre to DMSOPost) and gives the injection in its notes.
+
+The fCamk2 sessions have no cell types, no identity of the stimulated uLED for each pulse (only the pulse times), and no linearized position or trials. Session fCamk5 210406_sess10 has no cell types or light-response labels, because the lab's cell-type file describes a different spike sorting from the one in the file.
+
+One session of the earlier version is not included: fCamk2 201015_sess4. In its first sub-session the amplifier, auxiliary and supply files hold twice as many samples as the timing, digital and analog input files, so the electrophysiology and the spike times after that point are offset by 3,955.456 s from the behavior and the epochs. Which half of the recording is correct cannot be told from the files. Version 0.230705.1633 still holds the earlier conversion of this session, which has the same offset.
+KW  - Optogenetics
+KW  - Subthreshold dynamics
+KW  - Hippocampal formation
+KW  - Place cells
+KW  - Sharp-wave ripples
+KW  - CA1
+KW  - CA3
+KW  - In vivo electrophysiology
+KW  - Intracellular-like optogenetics
+KW  - Excitability dynamics
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - 20230630_AIBS_Patchseq_nonhuman_primate
 AU  - Mei, Nicholas
 DO  - 10.48324/DANDI.000569/0.230706.1630
@@ -8452,6 +8483,21 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Neuromodulation in neural organoids with shell MEAs
+AU  - Acha, Chris
+DO  - 10.48324/DANDI.001336/0.261202.2052
+UR  - https://dandiarchive.org/dandiset/001336/0.261202.2052
+AB  - Neural organoids (NOs) have emerged as important tissue engineering models for brain sciences and biocomputing. Establishing reliable relationships between stimulation and recording traces of electrical activity is essential to monitor the functionality of NOs, especially as it relates to realizing biocomputing paradigms such as reinforcement learning or stimulus discrimination. While researchers have demonstrated neuromodulation in NOs, they have primarily used 2D microelectrode arrays (MEAs) with limited access to the entire 3D contour of the NOs. Here, we report neuromodulation using tiny mimics of macroscale EEG caps or shell MEAs. Specifically, we observe that stimulating current within a specific range (20 to 30 µA) induced a statistically significant increase in neuron firing rate when comparing the activity five seconds before and after stimulation. We observed neuromodulatory behavior using both three- and 16-electrode shells and could generate 3D spatiotemporal maps of neuromodulatory activity around the surface of the NO. Our studies demonstrate a methodology for investigating 3D spatiotemporal neuromodulation in organoids of broad relevance to biomedical engineering and biocomputing. 
+This dataset includes recordings from 3 and 16-channel Shell MEAs from neural organoids, including baselines and in response to stimulation. 
+KW  - neural organoid
+KW  - microelectrode array
+KW  - local field potentials
+KW  - single units
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Fixed hot/cold stim medulla
 AU  - Balakrishnan, Kaarthik A
 DO  - 10.48324/DANDI.001337/0.250814.1917
@@ -10451,6 +10497,24 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Aery Jones et al (2026) Entorhinal cortex represents task-relevant remote locations independent of CA1
+AU  - Aery Jones, Emily
+AU  - Low, Isabel
+AU  - Cho, Frances
+AU  - Giocomo, Lisa
+DO  - 10.48324/DANDI.001701/0.261202.2034
+UR  - https://dandiarchive.org/dandiset/001701/0.261202.2034
+AB  - This dataset contains Neuropixels recordings from medial entorhinal cortex and hippocampus while mice learned a spatial match-to-sample task. Data includes spike times, LFP from select channels, trial information, 2D position, and head direction.
+
+KW  - entorhinal cortex
+KW  - hippocampus
+KW  - spatial navigation
+KW  - population decoding
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Hippocampal CA2 Perineuronal Net Degradation and Social Memory Deficits in a 5XFAD Alzheimer’s Disease Mouse Model
 AU  - Sontheimer, Harald
 DO  - 10.48324/DANDI.001702/0.260216.2323
@@ -11831,47 +11895,9 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-TY  - DATA
-T1  - Microinvasive Probes for Monitoring Electrical and Chemical Neural Activity in Nonhuman Primates
-AU  - Schwerdt, Helen N.
-AU  - Amjad, Usamma
-AU  - Mahajan, Shreya
-AU  - Choi, Jiwon
-AU  - Shrivastav, Ritesh
-AU  - Murray, Raymond
-AU  - Somich, Abby
-AU  - Coyne, Olivia
-DO  - 10.48324/DANDI.002013/0.261120.1306
-UR  - https://dandiarchive.org/dandiset/002013/0.261120.1306
-AB  - This dataset contains chronic neurochemical and electrophysiological recordings from the striatum of two adult female rhesus monkeys (Macaca mulatta; Monkey P and Monkey T), obtained with shaft-assisted micro-invasive probes (s-µIPs) and collected by the Schwerdt Lab at the University of Pittsburgh. It includes the processed data published on Zenodo (https://doi.org/10.5281/zenodo.14826579) together with the raw recordings from which they were derived. Recordings were made while the monkeys performed reward-biased eye movement tasks, in which the animal fixates a central cue, is shown a value cue signaling a large or small reward, and makes a saccade to a left or right target to obtain reward; trials include forced and free-choice conditions. Electrophysiology was acquired with a Neuralynx Digital Lynx SX system through a unity-gain headstage (HS-36, ±1 mV input range) at 30 kHz (Monkey P) or 32 kHz (Monkey T), bandpass filtered 0.1–7500 Hz. FSCV was performed with a triangular waveform (−0.35 to 1.34 V, 400 V/s) applied at 10 Hz, with current sampled at 25 kHz. For Monkey P (session 08/13/2018), the dataset includes raw broadband electrophysiology from striatal site cl3, spike-sorted units from Plexon Offline Sorter, and threshold-detected spikes with 48-sample waveforms. For Monkey T, session 09/13/2024 includes raw FSCV current and applied voltage from site c8dg together with trial-aligned, PCA-extracted dopamine, pH, motion, and oxidation current (at 0.6 V) time series (10 Hz, 60 s per trial); session 09/26/2024 includes raw broadband electrophysiology from sites c3bs and c3a and a bipolar beta-band LFP (c3bs referenced to c3a, 1 kHz, 60 s per trial centered on initial cue onset). Behavioral data are stored as a trials table with trial types and an annotated events table of task events (e.g., fixation onset, value cue onset, reward delivery, and error types) decoded from 8-bit Neuralynx event codes. The Neuralynx and FSCV systems were synchronized using shared trial-start event codes sent to both systems, and all data are expressed relative to the start of the Neuralynx recording.
-KW  - fast scan cyclic voltammetry
-KW  - electrophysiology
-KW  - dopamine
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
-TY  - DATA
-T1  - Aseptic, semi-sealed cranial chamber implants for chronic multi-channel neurochemical and electrophysiological neural recording in nonhuman primates
-AU  - Choi, Jiwon
-AU  - Amjad, Usamma
-AU  - Murray, Raymond
-AU  - Shrivastav, Ritesh
-AU  - Teichert, Tobias
-AU  - Goodell, Baldwin
-AU  - Olson, Matthew
-AU  - Schaeffer, David J.
-AU  - Oluoch, Julia K.
-AU  - Schwerdt, Helen N.
-DO  - 10.48324/DANDI.002014/0.261012.0921
-UR  - https://dandiarchive.org/dandiset/002014/0.261012.0921
-AB  - This dataset contains chronic neurochemical and electrophysiological recordings from the striatum of an adult female rhesus monkey (Macaca mulatta; Monkey T) implanted with an aseptic, semi-sealed cranial chamber, collected by the Schwerdt Lab at the University of Pittsburgh. It includes the processed data published on Zenodo (https://doi.org/10.5281/zenodo.14825992) together with the raw recordings from which they were derived. Recordings were made while the monkey performed a reward-biased eye movement task, in which the animal fixates a central cue, is shown a value cue signaling a large or small reward, and makes a saccade to a left or right target to obtain reward. Electrophysiology was acquired with a Neuralynx Digital Lynx SX system through a unity-gain headstage (HS-36, ±1 mV input range) at 32 kHz, bandpass filtered 0.1–7500 Hz. FSCV was performed with a triangular waveform applied at 10 Hz, with current sampled at 25 kHz. The session (09/27/2024) includes raw broadband electrophysiology from sites c7b, c5c and c5d; a bipolar beta-band LFP (c7b referenced to c5c, 1 kHz, 60 s per trial centered on initial cue onset); threshold-detected spikes with 48-sample waveforms and spike-sorted units (Plexon Offline Sorter) from site c5d; and raw FSCV current and applied voltage from site c8ds together with trial-aligned, PCA-extracted dopamine, pH, motion, and oxidation current (at 0.6 V) time series (10 Hz, 60 s per trial). Behavioral data are stored as a trials table with trial types and an annotated events table of task events (e.g., fixation onset, value cue onset, reward delivery, and error types) decoded from 8-bit Neuralynx event codes. The Neuralynx and FSCV systems were synchronized using shared trial-start event codes, and all data are expressed relative to the start of the Neuralynx recording.
-KW  - fast scan cyclic voltammetry
-KW  - electrophysiology
-KW  - dopamine
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
 TY  - DATA
 T1  - Aseptic, semi-sealed cranial chamber implants for chronic multi-channel neurochemical and electrophysiological neural recording in nonhuman primates
