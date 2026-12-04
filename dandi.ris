@@ -4283,6 +4283,26 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Multi-object working memory in macaque frontal cortex (N. Watters, J. Gabel, J. Tenenbaum, M. Jazayeri)
+AU  - Watters, Nick
+AU  - Gabel, John
+AU  - Jazayeri, Mehrdad
+DO  - 10.48324/DANDI.000620/0.261204.0247
+UR  - https://dandiarchive.org/dandiset/000620/0.261204.0247
+AB  - Dataset for macaque multi-object working memory task with frontal cortex neurophysiology recordings.
+KW  - macaque
+KW  - primate
+KW  - electrophysiology
+KW  - neuropixels
+KW  - working memory
+KW  - frontal cortex
+KW  - FEF
+KW  - DMFC
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Data for: Multimodal brain responses during movie watching: single-neuron, intracranial EEG, and fMRI in human patients
 AU  - Keles, Umit
 AU  - Dubois, Julien
@@ -11061,6 +11081,43 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Anxa1+ dopamine neuron vulnerability defines prodromal Parkinson's disease-like bradykinesia and procedural motor learning impairment
+AU  - Mantas, Ioannis
+AU  - Contestabile, Alessandro
+AU  - Skara, Vasiliki
+AU  - Loiseau, Camille
+AU  - Rubino, Eleonora
+AU  - Santos, Ines A.
+AU  - Cramb, Kaitlyn M. L.
+AU  - Filograna, Roberta
+AU  - Wade-Martins, Richard
+AU  - Magill, Peter J.
+AU  - Meletis, Konstantinos
+DO  - 10.48324/DANDI.001828/0.261203.1528
+UR  - https://dandiarchive.org/dandiset/001828/0.261203.1528
+AB  - This dataset holds behavioral video and fiber photometry recordings from a study of Anxa1-expressing dopamine neurons of the substantia nigra in mouse models of early Parkinson's disease, collected by the Meletis lab at Karolinska Institutet. The study identifies Anxa1+ dopamine neurons as selectively vulnerable in prodromal Parkinson's disease models and tests whether their function explains prodromal bradykinesia and procedural motor learning impairment. Mice were male and female on a C57BL/6N background: wild-type, Anxa1-Flp, DAT-Cre, MitoPark (DAT-Cre with a floxed Tfam allele), and Anxa1-Flp crossed with DAT-Cre. The manipulations are a mild 6-OHDA lesion, the MitoPark model at early and middle stages, chronic silencing of Anxa1+ neurons with tetanus toxin light chain (Tetx), and optogenetic inhibition of those neurons with Arch, each with its own control group.
+
+There is one NWB file per recording session, across five behavioral protocols: open field (DeepLabCut pose estimation, kinematics, and VAME motif analysis, with fiber photometry in a subset of sessions); an arrow maze choice task in a modified T-maze (DeepLabCut pose estimation); forelimb reaching for water drops (manually annotated reach attempts and outcomes, with pose estimation in the earlier cohorts); water consumption with fiber photometry of dLight1.3b or jGCaMP8m in the caudoputamen; and optogenetic stimulation of the substantia nigra with dLight1.3b photometry in the caudoputamen, without video.
+
+The cohort of each session is in general/session_metadata, together with its group and, where the protocol has them, the training or test day and the light condition. The cohorts are oft_6OHDA, oft_6ohda_tailStriatum, oft_mitopark_10-11weeks, oft_mitopark_15-18weeks, oft_Tetx, oft_anti_anxa1 and oft_fp in the open field; tmaze_6ohda and tmaze_anxa1_tet in the arrow maze; and reaching_test_anxa1_tet, reaching_test_anxa1_arch and reaching_test_6ohda_ts in the reaching task. The water consumption and optogenetic sessions are distinguished by group alone. The session ID is the original recording name, which does not always name the task: recording names with a tmaze prefix include open field sessions, and names with a reaching_test prefix include the water consumption sessions. The session description states the task.
+
+Fiber photometry used 470 nm excitation with a 405 nm isosbestic control. Videos are referenced from the NWB files and stored as separate assets. The VAME model used 42 clusters; the 37 motifs reported in the paper come from a merging step that is not part of the dataset. Positions and distances are in pixels unless stated otherwise.
+KW  - dopamine neurons
+KW  - Anxa1
+KW  - optogenetics
+KW  - fiber photometry
+KW  - motor learning
+KW  - procedural memory
+KW  - bradykinesia
+KW  - DeepLabCut
+KW  - VAME
+KW  - dLight1.3b
+KW  - GCaMP8m
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Cholinergic interneuron control of intrastriatal GABAergic circuits targeting spiny projection neurons is disrupted in Parkinson's disease models
 AU  - Belal, Marziyeh
 AU  - Perez-Rosello, Tamara
@@ -11648,6 +11705,45 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Leucine-rich repeat kinase 2 impairs the release sites of Parkinson’s disease vulnerable dopamine axons
+AU  - Chen, Chuyu
+AU  - He, Qianzi
+AU  - Tombesi, Giulia
+AU  - Napier, Eve
+AU  - Jaconelli, Matthew
+AU  - Moreno-Ramos, Oscar Andrés
+AU  - Serio, Hannah
+AU  - Naaldijk, Yahaira
+AU  - Promes, Vanessa
+AU  - Schneeweis, Amanda
+AU  - Quinn, Kaitlyn
+AU  - Nasios, Christopher
+AU  - Greggio, Elisa
+AU  - Kozorovitskiy, Yevgenia
+AU  - Arango, Daniel
+AU  - Khan, Amir R.
+AU  - Alessi, Dario R.
+AU  - Dombeck, Daniel A.
+AU  - Hilfiker, Sabine
+AU  - Awatramani, Rajeshwar
+AU  - Parisiadou, Loukia
+DO  - 10.48324/DANDI.001933/0.261203.1325
+UR  - https://dandiarchive.org/dandiset/001933/0.261203.1325
+AB  - Parkinson’s disease (PD) is defined pathologically by loss of dopamine-producing neurons in the substantia nigra pars compacta (SNc). Yet synaptic dysfunction emerges much earlier, making it essential to define the mechanisms that drive early nigrostriatal deregulation. In the SNc, molecularly distinct dopamine neuron subtypes show differential susceptibility to PD. In vivo fiber photometry of striatal dopamine release in awake, head-fixed mice expressing the dopamine sensor GRAB-DA3m. Two intersectional mouse lines targeting distinct dopamine neuron subtypes were studied: Anxa1-iCre mice (Anxa1+, vulnerable subtype) with fiber photometry in the dorsal lateral striatum (DLS), and Calb1-Cre mice (Calb1+, resilient subtype) with fiber photometry in the dorsal medial striatum (DMS). In each session, optogenetic activation of subtype-specific dopamine neuron cell bodies in the substantia nigra pars compacta (SNc) was achieved via Cre-dependent ChRmine expression and red-light (635 nm) stimulation. The experiment compares dopamine release between wild-type (LRRK2-WT) and LRRK2-G2019S knockin mice to investigate how pathogenic LRRK2 kinase activity affects dopamine synaptic function in a subtype-specific manner. This dandiset holds the fiber photometry and optogenetics recordings behind Figure 6 and Supplementary Figures 7 and 8 of the paper, from the 27 mice kept for analysis (15 Anxa1-iCre and 12 Calb1-Cre). Four other mice were excluded after post-hoc histological verification of virus expression and fiber placement and are not included: one Anxa1 LRRK2-G2019S mouse (abnormal GRAB-DA3m and ChRmine expression), one Calb1 LRRK2-G2019S mouse (off-target ChRmine expression) and two Calb1 LRRK2-WT mice (poor optic fiber placement). The proteomics, imaging and source data of the paper are deposited in PRIDE, the BioImage Archive and Zenodo, and are listed under related resources together with the analysis code.
+KW  - fiber photometry
+KW  - dopamine
+KW  - GRAB-DA
+KW  - optogenetics
+KW  - ChRmine
+KW  - Parkinson's disease
+KW  - substantia nigra
+KW  - striatum
+KW  - dopamine subtype
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - 2026_AIBS_Patcheq_HiMC_mouse
 AU  - Gonzalez, Limary
 DO  - 10.48324/DANDI.001938/0.260909.1659
@@ -11895,9 +11991,47 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
+TY  - DATA
+T1  - Microinvasive Probes for Monitoring Electrical and Chemical Neural Activity in Nonhuman Primates
+AU  - Schwerdt, Helen N.
+AU  - Amjad, Usamma
+AU  - Mahajan, Shreya
+AU  - Choi, Jiwon
+AU  - Shrivastav, Ritesh
+AU  - Murray, Raymond
+AU  - Somich, Abby
+AU  - Coyne, Olivia
+DO  - 10.48324/DANDI.002013/0.261120.1306
+UR  - https://dandiarchive.org/dandiset/002013/0.261120.1306
+AB  - This dataset contains chronic neurochemical and electrophysiological recordings from the striatum of two adult female rhesus monkeys (Macaca mulatta; Monkey P and Monkey T), obtained with shaft-assisted micro-invasive probes (s-µIPs) and collected by the Schwerdt Lab at the University of Pittsburgh. It includes the processed data published on Zenodo (https://doi.org/10.5281/zenodo.14826579) together with the raw recordings from which they were derived. Recordings were made while the monkeys performed reward-biased eye movement tasks, in which the animal fixates a central cue, is shown a value cue signaling a large or small reward, and makes a saccade to a left or right target to obtain reward; trials include forced and free-choice conditions. Electrophysiology was acquired with a Neuralynx Digital Lynx SX system through a unity-gain headstage (HS-36, ±1 mV input range) at 30 kHz (Monkey P) or 32 kHz (Monkey T), bandpass filtered 0.1–7500 Hz. FSCV was performed with a triangular waveform (−0.35 to 1.34 V, 400 V/s) applied at 10 Hz, with current sampled at 25 kHz. For Monkey P (session 08/13/2018), the dataset includes raw broadband electrophysiology from striatal site cl3, spike-sorted units from Plexon Offline Sorter, and threshold-detected spikes with 48-sample waveforms. For Monkey T, session 09/13/2024 includes raw FSCV current and applied voltage from site c8dg together with trial-aligned, PCA-extracted dopamine, pH, motion, and oxidation current (at 0.6 V) time series (10 Hz, 60 s per trial); session 09/26/2024 includes raw broadband electrophysiology from sites c3bs and c3a and a bipolar beta-band LFP (c3bs referenced to c3a, 1 kHz, 60 s per trial centered on initial cue onset). Behavioral data are stored as a trials table with trial types and an annotated events table of task events (e.g., fixation onset, value cue onset, reward delivery, and error types) decoded from 8-bit Neuralynx event codes. The Neuralynx and FSCV systems were synchronized using shared trial-start event codes sent to both systems, and all data are expressed relative to the start of the Neuralynx recording.
+KW  - fast scan cyclic voltammetry
+KW  - electrophysiology
+KW  - dopamine
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
 
-{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
+TY  - DATA
+T1  - Aseptic, semi-sealed cranial chamber implants for chronic multi-channel neurochemical and electrophysiological neural recording in nonhuman primates
+AU  - Choi, Jiwon
+AU  - Amjad, Usamma
+AU  - Murray, Raymond
+AU  - Shrivastav, Ritesh
+AU  - Teichert, Tobias
+AU  - Goodell, Baldwin
+AU  - Olson, Matthew
+AU  - Schaeffer, David J.
+AU  - Oluoch, Julia K.
+AU  - Schwerdt, Helen N.
+DO  - 10.48324/DANDI.002014/0.261012.0921
+UR  - https://dandiarchive.org/dandiset/002014/0.261012.0921
+AB  - This dataset contains chronic neurochemical and electrophysiological recordings from the striatum of an adult female rhesus monkey (Macaca mulatta; Monkey T) implanted with an aseptic, semi-sealed cranial chamber, collected by the Schwerdt Lab at the University of Pittsburgh. It includes the processed data published on Zenodo (https://doi.org/10.5281/zenodo.14825992) together with the raw recordings from which they were derived. Recordings were made while the monkey performed a reward-biased eye movement task, in which the animal fixates a central cue, is shown a value cue signaling a large or small reward, and makes a saccade to a left or right target to obtain reward. Electrophysiology was acquired with a Neuralynx Digital Lynx SX system through a unity-gain headstage (HS-36, ±1 mV input range) at 32 kHz, bandpass filtered 0.1–7500 Hz. FSCV was performed with a triangular waveform applied at 10 Hz, with current sampled at 25 kHz. The session (09/27/2024) includes raw broadband electrophysiology from sites c7b, c5c and c5d; a bipolar beta-band LFP (c7b referenced to c5c, 1 kHz, 60 s per trial centered on initial cue onset); threshold-detected spikes with 48-sample waveforms and spike-sorted units (Plexon Offline Sorter) from site c5d; and raw FSCV current and applied voltage from site c8ds together with trial-aligned, PCA-extracted dopamine, pH, motion, and oxidation current (at 0.6 V) time series (10 Hz, 60 s per trial). Behavioral data are stored as a trials table with trial types and an annotated events table of task events (e.g., fixation onset, value cue onset, reward delivery, and error types) decoded from 8-bit Neuralynx event codes. The Neuralynx and FSCV systems were synchronized using shared trial-start event codes, and all data are expressed relative to the start of the Neuralynx recording.
+KW  - fast scan cyclic voltammetry
+KW  - electrophysiology
+KW  - dopamine
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
 
 TY  - DATA
 T1  - Aseptic, semi-sealed cranial chamber implants for chronic multi-channel neurochemical and electrophysiological neural recording in nonhuman primates
