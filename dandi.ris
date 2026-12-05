@@ -12316,6 +12316,17 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Development of calcium signaling in postsynaptic neurons of the medial nucleus of the trapezoid body in the mouse
+AU  - Lu, Yong
+DO  - 10.48324/DANDI.002058/0.261204.1934
+UR  - https://dandiarchive.org/dandiset/002058/0.261204.1934
+AB  - This dataset contains microscopy images, electrophysiological recordings, and associated metadata supporting the findings that calcium signaling mediated by various transmitter receptors downregulates during development in MNTB neurons.
+KW  - medial nucleus of trapezoid body, calcium imaging, neuronal development, glutamate receptors, sound localization circuit
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - 'Theta-paced stimulation of the thalamic nucleus reuniens entrains mPFC-HPC oscillations and facilitates the acquisition of extinction memories' data
 AU  - Mourão, Flávio
 AU  - Maren, Stephen
