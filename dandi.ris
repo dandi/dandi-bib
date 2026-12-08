@@ -12205,26 +12205,9 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-TY  - DATA
-T1  - Amyloid Pathology in the Central Auditory Pathway of 5XFAD Mice Appears First in Auditory Cortex
-AU  - Weible, Aldis P
-DO  - 10.48324/DANDI.002035/0.261022.1829
-UR  - https://dandiarchive.org/dandiset/002035/0.261022.1829
-AB  - Raw widefield fluorescence images supporting: Weible AP, Wehr M (2022) Amyloid Pathology in the Central Auditory Pathway of 5XFAD Mice Appears First in Auditory Cortex. J Alzheimers Dis 89(4):1385-1402. doi:10.3233/JAD-220538. PMCID: PMC10097438.  Hemizygous 5XFAD mice (JAX 006554, B6SJL hybrid background) were perfused at P14-P150; brains were cut in 30 um coronal sections and labeled with anti-Abeta42 (Invitrogen 700254; Alexa Fluor 488 secondary) and DAPI. Images were acquired on a Zeiss Axio Imager A2 with an AxioCam MRm3 camera in ZEN 3.1, one channel per image. Wild-type controls showed no detectable label and were not imaged.  FILE FORMAT. Images are single-channel OME-TIFF. Where the original .czi survives intact they hold the 12-bit raw data (uint16). For a minority of images the .czi was missing or corrupted (including all images of mice 0245, 0242 and 0393); these were converted from ZEN's 8-bit .jpg export (display-scaled, signal channel only) and are marked SourceFormat / source_format = jpg.
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
-TY  - DATA
-T1  - One photon calcium imaging videos to record motor cortical acitvity in a progressive mouse model of nigrostriatal degeneration
-AU  - Chu, Hong-Yuan
-DO  - 10.48324/DANDI.002042/0.261028.2212
-UR  - https://dandiarchive.org/dandiset/002042/0.261028.2212
-AB  - this dandiset contains the calcium imaging videos recorded as follows: we used a progressive mouse model of nigrostriatal degeneration (i.e., MitoPark mice) to conduct longitudinal one-photon calcium imaging of neural activity in the M1 in freely moving animals during gradually worsening striatal DA depletion. To record calcium activity from cortical excitatory neurons, AAV9-CaMKII-GCaMP6f (Addgene #100834-AAV9, RRID: Addgene_100834-AAV9; volume = 300 nl, titer = 1 × 1013 GC/ml) was injected in M1 contralateral to the dominant paw [from bregma in mm, anteroposterior (AP) = +0.3 and +0.8, mediolateral (ML) = 1.25, dorsoventral (DV) = −1.0 from dura]. A prism GRIN lens attached to a baseplate (Cat # 1050-004419, Inscopix) was inserted in M1 at the AAV injection site centered at (in mm) AP = +0.5, ML = 1.0, DV = −0.5, so that the imaging plane would be parallel to the midline and faces M1 medially. In vivo calcium imaging was performed using nVue 1.0 (Inscopix, Cat # 1000-005735) and nVue 2.0 (Inscopix, Cat # 1000-006810) systems. GCaMP6f signal was recorded continuously at 20 Hz using the Inscopix Data Acquisition System by setting LED power at 0.2 -0.4 mW/mm2, exposure time at 50 ms, and sensor gain of 2 to 4. Paper can be found at https://doi.org/10.64898/2026.05.29.728524
-KW  - motor cortex, parkinson's disease, mitopark, calcium imaging
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
 TY  - DATA
 T1  - Separating and combining motor memories with training order
@@ -12443,6 +12426,46 @@ Methods: Spectra were recorded from 1 MHz to 10 mHz at 10 points per decade. Mos
 The manuscript analyzed the data with the measurement model program (Watson & Orazem) to assess stochastic error structure and consistency with the Kramers–Kronig relations.
 
 Funding: NIH U01 grant 1U01NS126052-01.
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
+T1  - Olfactory-visual integration in Honeybee mushroom body output neurons
+AU  - Aliyam Veetil Zynudheen, Athil Althaf
+AU  - Strube-Bloss, Martin
+AU  - Dürr, Volker
+AU  - Nicolaidou, Andrea Rafaela
+AU  - Groh, Claudia
+AU  - Rössler, Wolfgang
+DO  - 10.48324/DANDI.002133/0.261207.1508
+UR  - https://dandiarchive.org/dandiset/002133/0.261207.1508
+AB  - Extracellular multi-unit recordings from Mushroom Body Output Neurons in honeybee foragers. Spike timings and firing rates of the MBON units with respect to 3 different light stimuli (blue, UV, green), 3 different odours (peppermint, farnesol, geraniol) and two compound stimuli (light + odour) (blue + peppermint, UV + farnesol). The data were used to study how different MBONs respond to the different compound stimuli compared with their constituent unimodal stimuli and were part of the published article "Form informs function: innervation patterns of projection neurons correspond to response profiles of mushroom body output neurons during olfactory-visual integration
+KW  - apis mellifera 
+KW  - mushroom body output neurons
+KW  - olfaction
+KW  - vision
+KW  - multi-unit recordings
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
+T1  - Olfactory-visual integration in Honeybee mushroom body output neurons
+AU  - Aliyam Veetil Zynudheen, Athil Althaf
+AU  - Nicolaidou, Andrea Rafaela
+AU  - Groh, Claudia
+AU  - Dürr, Volker
+AU  - Rössler, Wolfgang
+AU  - Strube-Bloss, Martin
+DO  - 10.48324/DANDI.002133/0.261207.1523
+UR  - https://dandiarchive.org/dandiset/002133/0.261207.1523
+AB  - Extracellular multi-unit recordings from Mushroom Body Output Neurons in honeybee foragers. Spike timings and firing rates of the MBON units with respect to 3 different light stimuli (blue, UV, green), 3 different odours (peppermint, farnesol, geraniol) and two compound stimuli (light + odour) (blue + peppermint, UV + farnesol). The data were used to study how different MBONs respond to the different compound stimuli compared with their constituent unimodal stimuli and were part of the published article "Form informs function: innervation patterns of projection neurons correspond to response profiles of mushroom body output neurons during olfactory-visual integration
+KW  - apis mellifera 
+KW  - mushroom body output neurons
+KW  - olfaction
+KW  - vision
+KW  - multi-unit recordings
 PY  - 2026
 PB  - DANDI Archive
 ER  - 
