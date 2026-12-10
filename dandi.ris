@@ -1396,6 +1396,22 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Structure and variability of delay activity in premotor cortex
+AU  - Even-Chen, Nir
+AU  - Sheffer, Blue
+AU  - Vyas, Saurabh
+AU  - Ryu, Stephen
+AU  - Shenoy, Krishna
+DO  - 10.48324/DANDI.000121/0.261209.0511
+UR  - https://dandiarchive.org/dandiset/000121/0.261209.0511
+AB  - Extracellular physiology data of monkeys implanted with 96 channel Blackrock Utah arrays in the Motor cortex and Premotor cortex. Each file contains a sessions worth of data for one monkey (total 2) performing 1 of the four cursor movement task designs. The data contains hand, eye and cursor position data, LFP, multiunit threshold crossings (unsorted, one unit per electrode) and other task related trialized data.
+
+Notes on matching the paper (Even-Chen et al., 2019). Targets on the x axis are horizontal and targets on the y axis are vertical. By this reading, Reggie's sessions of 2017-01-15 and 2017-01-16 are the horizontal line and those of 2017-01-17 and 2017-01-18 are the vertical line; the paper lists these dates the other way round. The 912 trials the paper reports for Reggie's 3-rings session (2017-01-19) match the successful delayed trials of save_tag blocks 6, 8 and 10. Both points are inferred from the data and were not confirmed by the authors.
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - NWB API Test Data
 AU  - Ly, Ryan
 DO  - 10.48324/DANDI.000126/0.210813.0327
@@ -6954,6 +6970,34 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Unique functional responses differentially map onto genetic subtypes of dopamine neurons
+AU  - Azcorra, Maite
+AU  - Gaertner, Zachary
+AU  - Davidson, Connor
+AU  - He, Qianzi
+AU  - Kim, Hailey
+AU  - Nagappan, Shivathmihai
+AU  - Hayes, Cooper K.
+AU  - Ramakrishnan, Charu
+AU  - Fenno, Lief
+AU  - Kim, Yoon Seok
+AU  - Deisseroth, Karl
+AU  - Longnecker, Richard
+AU  - Awatramani, Rajeshwar
+AU  - Dombeck, Daniel A.
+DO  - 10.48324/DANDI.001038/0.261209.0921
+UR  - https://dandiarchive.org/dandiset/001038/0.261209.0921
+AB  - Dopamine neurons are characterized by their response to unexpected rewards, but they also fire during movement and aversive stimuli. Dopamine neuron diversity has been observed based on molecular expression profiles; however, whether different functions map onto such genetic subtypes remains unclear. In this study, we established that three genetic dopamine neuron subtypes within the substantia nigra pars compacta, characterized by the expression of Slc17a6 (Vglut2), Calb1 and Anxa1, each have a unique set of responses to rewards, aversive stimuli and accelerations and decelerations, and these signaling patterns are highly correlated between somas and axons within subtypes. Remarkably, reward responses were almost entirely absent in the Anxa1+ subtype, which instead displayed acceleration-correlated signaling. Our findings establish a connection between functional and genetic dopamine neuron subtypes and demonstrate that molecular expression patterns can serve as a common framework to dissect dopaminergic functions.
+KW  - Fiber photometry
+KW  - GCaMP6f
+KW  - Dopamine
+KW  - substantia nigra pars compacta 
+KW  - striatum
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Dataset of long-term multi-site LFP activity with spontaneous chronic seizures recorded in temporal lobe epilepsy rats.
 AU  - Haoqi, Ni
 AU  - Yufang, Yang
@@ -11951,25 +11995,7 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-TY  - DATA
-T1  - Early dopamine disruption in the entorhinal cortex of a knock-in model of Alzheimer’s disease
-AU  - Igarashi, Kei M.
-DO  - 10.48324/DANDI.001968/0.260914.1316
-UR  - https://dandiarchive.org/dandiset/001968/0.260914.1316
-AB  - This Dandiset contains data associated with Nakagawa et al. (2026), “Early dopamine disruption in the entorhinal cortex of a knock-in model of Alzheimer’s disease,” published in Nature Neuroscience.
-KW  - Alzheimer’s disease
-KW  - lateral entorhinal cortex
-KW  - dopamine
-KW  - associative memory
-KW  - memory encoding
-KW  - APP knock-in mouse
-KW  - electrophysiology
-KW  - optogenetics
-KW  - L-DOPA
-KW  - olfactory learning
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
 TY  - DATA
 T1  - Locus coeruleus activation transforms cortical taste representations
