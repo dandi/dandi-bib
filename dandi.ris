@@ -7285,6 +7285,37 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Targeted micro-fiber arrays for measuring and manipulating localized multi-scale neural dynamics over large, deep brain volumes during behavior
+AU  - Vu, Mai-Anh T.
+AU  - Brown, Eleanor H.
+AU  - Wen, Michelle J.
+AU  - Noggle, Christian A.
+AU  - Zhang, Zicheng
+AU  - Monk, Kevin J.
+AU  - Bouabid, Safa
+AU  - Mroz, Lydia
+AU  - Graham, Benjamin M.
+AU  - Zhuo, Yizhou
+AU  - Li, Yulong
+AU  - Otchy, Timothy M.
+AU  - Tian, Lin
+AU  - Davison, Ian G.
+AU  - Boas, David A.
+AU  - Howe, Mark W.
+DO  - 10.48324/DANDI.001084/0.261211.1238
+UR  - https://dandiarchive.org/dandiset/001084/0.261211.1238
+AB  - Neural population dynamics relevant to behavior vary over multiple spatial and temporal scales across three-dimensional volumes. Current optical approaches lack the spatial coverage and resolution necessary to measure and manipulate naturally occurring patterns of large-scale, distributed dynamics within and across deep brain regions such as the striatum. We designed a new micro-fiber array approach capable of chronically measuring and optogenetically manipulating local dynamics across over 100 targeted locations simultaneously in head-fixed and freely moving mice, enabling the investigation of cell-type- and neurotransmitter-specific signals over arbitrary 3D volumes at a spatial resolution and coverage previously inaccessible. We applied this method to resolve rapid dopamine release dynamics across the striatum, revealing distinct, modality-specific spatiotemporal patterns in response to salient sensory stimuli extending over millimeters of tissue.
+KW  - multi-site photometry
+KW  - behaving mice
+KW  - freely moving mice
+KW  - striatum
+KW  - dopamine
+KW  - neuromodulation
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Encoding of female mating dynamics by a hypothalamic line attractor
 AU  - Nair, Aditya
 DO  - 10.48324/DANDI.001097/0.240814.1849
@@ -12557,6 +12588,20 @@ DO  - 10.48324/DANDI.002134/0.261208.2000
 UR  - https://dandiarchive.org/dandiset/002134/0.261208.2000
 AB  - This dataset contains electrophysiological recordings, microscopy images, and associated metadata supporting the findings that neurons in SLN, a relay station between the auditory cortex to the MNTB, are highly excitable and group I mGluRs further enhance their excitability.
 KW  - intrinsic excitability, EPSC, medial nucleus of the trapezoid body, metabotropic glutamate receptor, non-calyceal input, patch clamp electrophysiology, semilunar nucleus
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
+T1  - Rat Focal Cortical Epilepsy EEG
+AU  - Fletcher, David
+DO  - 10.48324/DANDI.002173/0.261211.2115
+UR  - https://dandiarchive.org/dandiset/002173/0.261211.2115
+AB  - EEG data for validation of FeCl3 model of focal cortical epilepsy
+KW  - rat
+KW  - eeg
+KW  - focal cortical epilepsy
+KW  - ferric chloride
 PY  - 2026
 PB  - DANDI Archive
 ER  - 
