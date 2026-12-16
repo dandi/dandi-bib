@@ -6692,6 +6692,39 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Dopamine signaling in the dorsomedial striatum promotes compulsive behavior
+AU  - Seiler, Jillian L.
+AU  - Cosme, Caitlin V.
+AU  - Sherathiya, Venus N.
+AU  - Schaid, Michael D.
+AU  - Bianco, Joseph M.
+AU  - Bridgemohan, Abigael S.
+AU  - Lerner, Talia N.
+DO  - 10.48324/DANDI.000971/0.261215.2041
+UR  - https://dandiarchive.org/dandiset/000971/0.261215.2041
+AB  - Compulsive behavior is a defining feature of disorders such as substance use disorders. Current evidence
+suggests that corticostriatal circuits control the expression of established compulsions, but little is known
+about the mechanisms regulating the development of compulsions. We hypothesized that dopamine, a critical modulator of striatal synaptic plasticity, could control alterations in corticostriatal circuits leading to the
+development of compulsions (defined here as continued reward seeking in the face of punishment). We used
+dual-site fiber photometry to measure dopamine axon activity in the dorsomedial striatum (DMS) and the
+dorsolateral striatum (DLS) as compulsions emerged. Individual variability in the speed with which compulsions emerged was predicted by DMS dopamine axon activity. Amplifying this dopamine signal accelerated
+animals’ transitions to compulsion, whereas inhibition delayed it. In contrast, amplifying DLS dopamine
+signaling had no effect on the emergence of compulsions. These results establish DMS dopamine signaling
+as a key controller of the development of compulsive reward seeking.
+KW  - dorsal striatum
+KW  - dopamine
+KW  - substantia nigra
+KW  - reward learning
+KW  - habit formation
+KW  - compulsive behavior
+KW  - punishment-resistant reward seeking
+KW  - fiber photometry
+KW  - optogenetics
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Single Day W-Track Learning
 AU  - Shin, Justin
 DO  - 10.48324/DANDI.000978/0.240511.0247
@@ -12001,38 +12034,9 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-TY  - DATA
-T1  - Electrophysiology and fiber photometry of VTA-pontine circuits during backward locomotion
-AU  - Gonzalez-Cabrera, Cristian
-DO  - 10.48324/DANDI.001955/0.261103.0758
-UR  - https://dandiarchive.org/dandiset/001955/0.261103.0758
-AB  - Electrophysiology and fiber photometry datasets investigating ventral tegmental area (VTA) projections to pontine regions involved in locomotor control. This Dandiset supports the study “A VTA-pontine GABA pathway biases locomotor direction via local and distal inhibition.”  Dataset overview  This Dandiset contains neurophysiology datasets provided in Neurodata Without Borders (NWB) format and comprises three main experimental groups:  1. Acute extracellular electrophysiology  These files contain acute VTA silicon-probe recordings performed during optogenetic identification and pathway-stimulation experiments. Recordings include extracellular electrophysiology, optogenetic stimulation timing, electrode metadata, and subject/session information.  2. Chronic extracellular electrophysiology  These files contain chronic VTA recordings acquired during controlled forward and reverse locomotion. Animals were positioned on a custom rotarod used to impose the direction and timing of locomotion while neural activity was recorded.  The study does not report rotarod performance as a separate behavioral outcome. Therefore, no independent “rotarod performance” dataset exists. The relevant dataset consists of the chronic electrophysiological recordings together with synchronized information describing rotation onset, direction, timing, and experimental condition.  3. Fiber photometry  These files contain VTA dopaminergic fiber-photometry recordings from experimental and control animals during optogenetic stimulation of the VTA-PnO pathway. Experimental conditions include 5 Hz, 10 Hz, 20 Hz, and continuous stimulation. NWB files contain calcium-dependent and isosbestic signals, timestamps, stimulation intervals, and relevant subject/session metadata.  Associated processed data and resources  Figure-level source data, derived quantitative analyses, microscopy-related data, behavioral source data, the Key Resource Table, and associated supporting files are available through Zenodo:  https://doi.org/10.5281/zenodo.21390830  Analysis code is available at:  https://github.com/CGonzC/VTAPnO_Locomotion_Analysis  Detailed experimental protocols are available at:  https://doi.org/10.17504/protocols.io.bp2l6epmrgqe.v1
-KW  - ventral tegmental area
-KW  - pons
-KW  - oral pontine reticular nucleus
-KW  - backward locomotion
-KW  - GABAergic 
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
-TY  - DATA
-T1  - Lee V1–CA1 project
-AU  - Lee, Kyu Hyun
-DO  - 10.48324/DANDI.001958/0.260829.0404
-UR  - https://dandiarchive.org/dandiset/001958/0.260829.0404
-AB  - Data for "A cognitive representation in primary visual cortex modulated by vision" by Kyu Hyun Lee, Philip Adenekan, Fan Gao, Jenny Zhou, Jose Hernandez, Allison Yorita, Razi Haque, Kenneth Kay, Massimo Scanziani, Loren M. Frank.
-KW  - rat
-KW  - v1
-KW  - ca1
-KW  - visual cortex
-KW  - hippocampus
-KW  - electrophysiology
-KW  - freely moving
-KW  - ephys
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
 TY  - DATA
 T1  - Data for "Large-scale electrophysiological mapping relates intrinsic properties to network dynamics in vivo"
@@ -12345,6 +12349,19 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model of Alzheimer’s Disease: Histology data
+AU  - Wright, Alexa L
+AU  - Weible, Aldis P
+AU  - Estes, Olivia B
+DO  - 10.48324/DANDI.002037/0.261215.2105
+UR  - https://dandiarchive.org/dandiset/002037/0.261215.2105
+AB  - Raw widefield fluorescence images of Aβ42 immunolabeling and DAPI in brain sections from hemizygous 5XFAD mice, supporting Wright AL, Weible AP, Estes OB, Wehr M (2025) "Ketamine does not rescue plaque load or gap detection in the 5XFAD mouse model of Alzheimer's disease," Frontiers in Aging Neuroscience 17:1505908 (doi:10.3389/fnagi.2025.1505908; PMCID PMC11830726). The histology validates the study's primary behavioral result (acoustic startle gap detection), which is shared separately in DANDI: 002175. Mice received sub-anesthetic ketamine (10 mg/kg i.p.) or saline, either as a single injection on P119 (Acute protocol: 10 mice, 6 ketamine / 4 saline) or daily from P45 to P156 (Chronic protocol: 14 mice, 7 ketamine / 7 saline); 24 mice in total (13 male, 11 female). Mice were perfused within 24 h of their final behavioral session (P134 acute, P156 chronic). Brains were cut in 30 µm coronal sections and labeled with rabbit anti-Aβ42 (Invitrogen 700254; Alexa Fluor 488 secondary) and DAPI. Plaques were quantified in primary auditory cortex (layers 5a–6b) and the caudal pontine reticular nucleus (PRNc).Images (3,237) were acquired on a Zeiss Axio Imager A2 with an AxioCam MRm3 camera in ZEN 3.1, one channel per image, and are organized as BIDS-Microscopy: single-channel OME-TIFF holding the original 12-bit data. Each image sequence begins with low-magnification (12.5X) coronal overviews used to locate 100X and 200X fields; 200X fields include Aβ42 images at several focal depths plus DAPI images. Because objectives were changed by hand, magnification and pixel size were inferred from image content and checked by visual review; each image's sidecar records how. Protocol, treatment, sex and age are given in participants.tsv; acquisition times and original file names in each subject's scans.tsv. See the README for details, including a note on mouse 1531, whose metadata were re-linked by acquisition timestamp. Includes all mice in the published analysis; counts may differ from the paper's Methods due to mice excluded for Pde6b genotype.
+KW  - Alzheimer’s disease, 5XFAD, amyloid beta, Aβ42, ketamine, plaque load, auditory cortex, pontine reticular nucleus, immunohistochemistry, fluorescence microscopy
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - One photon calcium imaging videos to record motor cortical acitvity in a progressive mouse model of nigrostriatal degeneration
 AU  - Chu, Hong-Yuan
 DO  - 10.48324/DANDI.002042/0.261028.2212
@@ -12645,6 +12662,18 @@ KW  - rat
 KW  - eeg
 KW  - focal cortical epilepsy
 KW  - ferric chloride
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
+T1  - Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model of Alzheimer’s Disease: Behavior data
+AU  - Wright, Alexa L.
+AU  - Weible, Aldis P.
+AU  - Estes, Olivia B
+DO  - 10.48324/DANDI.002175/0.261215.2105
+UR  - https://dandiarchive.org/dandiset/002175/0.261215.2105
+AB  - Gap detection behavior (gap-induced prepulse inhibition of the acoustic startle, GPIAS) from 5XFAD and wild-type littermate mice given ketamine (10 mg/kg i.p.) or saline, as a single injection (Acute) or daily (Chronic), supporting Wright AL, Weible AP, Estes OB, Wehr M (2025) Front Aging Neurosci 17:1505908. Each session has a processed file (trial timing, per-trial startle magnitude and waveforms, %GPIAS per gap duration) and a raw file (continuous 30 kHz piezo signal). Includes all mice in the published analysis; counts may differ from the paper's Methods due to mice excluded for Pde6b genotype. Histology for this study is shared separately in DANDI:002037. 
 PY  - 2026
 PB  - DANDI Archive
 ER  - 
