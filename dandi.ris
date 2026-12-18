@@ -12049,7 +12049,23 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
+TY  - DATA
+T1  - Lee V1–CA1 project
+AU  - Lee, Kyu Hyun
+DO  - 10.48324/DANDI.001958/0.260829.0404
+UR  - https://dandiarchive.org/dandiset/001958/0.260829.0404
+AB  - Data for "A cognitive representation in primary visual cortex modulated by vision" by Kyu Hyun Lee, Philip Adenekan, Fan Gao, Jenny Zhou, Jose Hernandez, Allison Yorita, Razi Haque, Kenneth Kay, Massimo Scanziani, Loren M. Frank.
+KW  - rat
+KW  - v1
+KW  - ca1
+KW  - visual cortex
+KW  - hippocampus
+KW  - electrophysiology
+KW  - freely moving
+KW  - ephys
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
 
 TY  - DATA
 T1  - Data for "Large-scale electrophysiological mapping relates intrinsic properties to network dynamics in vivo"
