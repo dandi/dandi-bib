@@ -4,9 +4,9 @@ Complete bibliography for all published DANDI datasets in BibTeX and RIS formats
 
 ## Statistics
 
-- **Dandisets**: 490
-- **Published Versions**: 1233
-- **Total Records**: 1714 (including "latest" entries)
+- **Dandisets**: 491
+- **Published Versions**: 1235
+- **Total Records**: 1716 (including "latest" entries)
 
 ### Known Issues
 
