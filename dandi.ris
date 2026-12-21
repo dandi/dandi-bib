@@ -11723,18 +11723,7 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-TY  - DATA
-T1  - SalidoLab 2024.Genes paper. WVU humans with IMPG1/2 mutations
-AU  - SALIDO, EZEQUIEL
-DO  - 10.48324/DANDI.001882/0.260701.1757
-UR  - https://dandiarchive.org/dandiset/001882/0.260701.1757
-AB  - This Dandiset contains the curated, public-domain scientific data evaluating the phenotypic, genotypic, and structural impacts of mutations in the interphotoreceptor matrix proteoglycans 1 and 2 (IMPG1 and IMPG2). The data directly supports the findings published in "Yuan M, Chatterjee S, Leys M, Odom JV, Salido EM. Prevalence of IMPG1 and IMPG2 Mutations Leading to Retinitis Pigmentosa or Vitelliform Macular Dystrophy in a Cohort of Patients with Inherited Retinal Dystrophies. Genes (Basel). 2025 Jan 1;16(1):43. doi: 10.3390/genes16010043. PMID: 39858590; PMCID: PMC11764596.", which establishes the clinical presentations and estimated prevalence of these rare variants within an inherited retinal dystrophy (IRD) patient population.
-KW  - IMPG1
-KW  - IMPG2
-KW  - humans
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
 TY  - DATA
 T1  - Transformations in prefrontal ensemble activity underlying rapid threat avoidance learning
@@ -12450,9 +12439,39 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
+TY  - DATA
+T1  - Shared and task-specific choice codes coexist across cortical populations
+AU  - Bandi, Akhil
+DO  - 10.48324/DANDI.002050/0.261105.1344
+UR  - https://dandiarchive.org/dandiset/002050/0.261105.1344
+AB  - Two-photon calcium imaging of mouse parietal cortex during performance of multiple decision-making tasks in the same session (visual, audio, multisensory). 39  imaging sessions (GCaMP6s, CaMKII-tTA x GCaMP6s mice, 7 mice) from posterior parietal cortex at 150–350 µm depth, imaged at 15.1 Hz while mice ran through a virtual-reality T-maze. In blocks of trials, mice turned left or right according to a visual cue (Gabor patch at 0° or 90°), an auditory cue (sound from the left or right speaker), or both cues together (congruent). Each NWB file holds suite2p ROIs, raw and neuropil fluorescence, dF/F and deconvolved activity, per-frame VR position, velocity and view angle, a trial table with cue, choice, outcome and context, and context blocks as epochs. Raw imaging movies are not included.
+KW  - two-photon calcium imaging; 
+KW  - GCaMP6s 
+KW  - posterior parietal cortex
+KW  - virtual reality
+KW  - T-maze
+KW  - visual discrimination
+KW  - auditory discrimination
+KW  - multisensory
+KW  - context-dependent decision making
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
 
-{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
+TY  - DATA
+T1  - Data for 'Associative coding of conditioned fear in the thalamic nucleus reuniens in rodents and humans' research paper
+AU  - Tuna, Tugce
+DO  - 10.48324/DANDI.002052/0.261116.2107
+UR  - https://dandiarchive.org/dandiset/002052/0.261116.2107
+AB  - Fiber photometric and single-unit electrophysiological recording data from the thalamic nucleus reuniens in male and female Long-Evans rats. Recordings spanned multiple days, including habituation, auditory fear conditioning, conditioning context extinction and retrieval, and cued extinction and retrieval. This Dandiset contains raw recordings. For processed data underlying each figure panel in the paper, please refer to: https://static-content.springer.com/esm/art%3A10.1038%2Fs42003-025-08580-0/MediaObjects/42003_2025_8580_MOESM3_ESM.xlsx.
+KW  - nucleus reuniens
+KW  - fear conditioning
+KW  - extinction
+KW  - fiber photometry
+KW  - single-unit recordings
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
 
 TY  - DATA
 T1  - Calcium imaging of pyramidal cells and LFP recordings in layer 5 of mouse primary motor cortex
