@@ -11723,7 +11723,18 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
+TY  - DATA
+T1  - SalidoLab 2024.Genes paper. WVU humans with IMPG1/2 mutations
+AU  - SALIDO, EZEQUIEL
+DO  - 10.48324/DANDI.001882/0.260701.1757
+UR  - https://dandiarchive.org/dandiset/001882/0.260701.1757
+AB  - This Dandiset contains the curated, public-domain scientific data evaluating the phenotypic, genotypic, and structural impacts of mutations in the interphotoreceptor matrix proteoglycans 1 and 2 (IMPG1 and IMPG2). The data directly supports the findings published in "Yuan M, Chatterjee S, Leys M, Odom JV, Salido EM. Prevalence of IMPG1 and IMPG2 Mutations Leading to Retinitis Pigmentosa or Vitelliform Macular Dystrophy in a Cohort of Patients with Inherited Retinal Dystrophies. Genes (Basel). 2025 Jan 1;16(1):43. doi: 10.3390/genes16010043. PMID: 39858590; PMCID: PMC11764596.", which establishes the clinical presentations and estimated prevalence of these rare variants within an inherited retinal dystrophy (IRD) patient population.
+KW  - IMPG1
+KW  - IMPG2
+KW  - humans
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
 
 TY  - DATA
 T1  - Transformations in prefrontal ensemble activity underlying rapid threat avoidance learning
