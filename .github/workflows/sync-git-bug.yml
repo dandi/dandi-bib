@@ -61,9 +61,10 @@ jobs:
       - name: Fetch existing git-bug refs
         run: |
           # Fetch both bugs and identities BEFORE configuring the bridge.
-          # bridge new's FinishConfig() looks up identities by GitHub login
-          # metadata -- if identity refs are already present it reuses them
-          # instead of creating a new identity each run.
+          # "Configure bridge" below looks up the bridge's identity by its
+          # GitHub login metadata among these refs, and so does bridge
+          # new's FinishConfig() -- if identity refs are already present it
+          # reuses them instead of creating a new identity each run.
           git fetch origin 'refs/identities/*:refs/identities/*' || true
           git fetch origin 'refs/bugs/*:refs/bugs/*' || true
           # Invalidate cache so git-bug picks up freshly fetched refs
@@ -101,8 +102,10 @@ jobs:
           # So do not call it once the bridge's identity exists (fetched
           # above): adopt that identity, store the token, and write the
           # four settings `bridge new` would have stored.  None of that
-          # talks to GitHub; a bad token or repository then fails
-          # "Pull issues from GitHub" instead.
+          # talks to GitHub, so check the token's access to the repository
+          # here, as `bridge new` did (authenticated, so not subject to
+          # the anonymous quota): `git-bug bridge pull` only prints an
+          # "import error" for a bad token or repository and exits 0.
           owner="${GITHUB_REPOSITORY_OWNER}"
           project="${GITHUB_REPOSITORY#*/}"
           identity=
@@ -115,6 +118,7 @@ jobs:
             fi
           done < <(git for-each-ref --format='%(refname)' refs/identities/)
           if [ -n "$identity" ]; then
+            gh api "repos/$owner/$project" --jq .full_name
             git-bug user adopt "$identity"
             # Token on stdin, not argv; output has the token's ID only.
             printf '%s\n' "$GH_TOKEN" \
