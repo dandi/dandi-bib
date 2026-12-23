@@ -61,9 +61,10 @@ jobs:
       - name: Fetch existing git-bug refs
         run: |
           # Fetch both bugs and identities BEFORE configuring the bridge.
-          # bridge new's FinishConfig() looks up identities by GitHub login
-          # metadata -- if identity refs are already present it reuses them
-          # instead of creating a new identity each run.
+          # "Configure bridge" below looks up the bridge's identity by its
+          # GitHub login metadata among these refs, and so does bridge
+          # new's FinishConfig() -- if identity refs are already present it
+          # reuses them instead of creating a new identity each run.
           git fetch origin 'refs/identities/*:refs/identities/*' || true
           git fetch origin 'refs/bugs/*:refs/bugs/*' || true
           # Invalidate cache so git-bug picks up freshly fetched refs
@@ -84,26 +85,63 @@ jobs:
       - name: Configure bridge
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The login GITHUB_TOKEN authenticates as; the identity the
+          # bridge imports under carries it as `github-login` metadata.
+          BRIDGE_LOGIN: github-actions[bot]
         run: |
-          # Each CI run is a fresh clone so we must always run bridge new.
-          # On first run (after identity cleanup) this creates one
-          # "github-actions" identity.  On subsequent runs, the identity
-          # refs fetched above let FinishConfig() find and reuse it via
-          # GitHub login metadata -- no new identity is created.
+          # Each CI run is a fresh clone so the bridge has to be configured
+          # on every run.
           #
-          # `bridge new` validates --owner via an *unauthenticated*
+          # `git-bug bridge new` validates --owner via an *unauthenticated*
           # GET https://api.github.com/users/<owner> (git-bug ignores
           # --token for that call).  Shared runner IPs regularly exhaust
-          # the 60 req/h anonymous quota, and git-bug then fails with the
-          # misleading "invalid parameter owner: " (empty owner).  Retry,
-          # waiting for the anonymous quota to reset (capped) in between.
-          # Nothing is persisted when that check fails, so retrying is safe.
+          # the 60 req/h anonymous quota -- at times for longer than is
+          # worth waiting -- and git-bug then fails with the misleading
+          # "invalid parameter owner: " (empty owner).
+          #
+          # So do not call it once the bridge's identity exists (fetched
+          # above): adopt that identity, store the token, and write the
+          # four settings `bridge new` would have stored.  None of that
+          # talks to GitHub, so check the token's access to the repository
+          # here, as `bridge new` did (authenticated, so not subject to
+          # the anonymous quota): `git-bug bridge pull` only prints an
+          # "import error" for a bad token or repository and exits 0.
+          owner="${GITHUB_REPOSITORY_OWNER}"
+          project="${GITHUB_REPOSITORY#*/}"
+          identity=
+          while read -r ref; do
+            if git cat-file -p "$ref:version" \
+                | jq -e --arg login "$BRIDGE_LOGIN" \
+                    '.metadata["github-login"] == $login' >/dev/null; then
+              identity="${ref##*/}"
+              break
+            fi
+          done < <(git for-each-ref --format='%(refname)' refs/identities/)
+          if [ -n "$identity" ]; then
+            gh api "repos/$owner/$project" --jq .full_name
+            git-bug user adopt "$identity"
+            # Token on stdin, not argv; output has the token's ID only.
+            printf '%s\n' "$GH_TOKEN" \
+              | git-bug bridge auth add-token \
+                  --target=github --login="$BRIDGE_LOGIN"
+            git config --local git-bug.bridge.github.target github
+            git config --local git-bug.bridge.github.owner "$owner"
+            git config --local git-bug.bridge.github.project "$project"
+            git config --local git-bug.bridge.github.default-login \
+              "$BRIDGE_LOGIN"
+            exit 0
+          fi
+
+          # First run (no identity yet): `bridge new` creates one
+          # "github-actions" identity.  Retry, waiting for the anonymous
+          # quota to reset (capped) in between.  Nothing is persisted when
+          # the owner check fails, so retrying is safe.
           for attempt in 1 2 3 4 5; do
             if git-bug bridge new \
                 --name=github \
                 --target=github \
-                --owner="${GITHUB_REPOSITORY_OWNER}" \
-                --project="${GITHUB_REPOSITORY#*/}" \
+                --owner="$owner" \
+                --project="$project" \
                 --token="$GH_TOKEN" \
                 --non-interactive; then
               exit 0
