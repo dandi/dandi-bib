@@ -12501,34 +12501,9 @@ PY  - 2026
 PB  - DANDI Archive
 ER  - 
 
-TY  - DATA
-T1  - Development of calcium signaling in postsynaptic neurons of the medial nucleus of the trapezoid body in the mouse
-AU  - Lu, Yong
-DO  - 10.48324/DANDI.002058/0.261204.1934
-UR  - https://dandiarchive.org/dandiset/002058/0.261204.1934
-AB  - This dataset contains microscopy images, electrophysiological recordings, and associated metadata supporting the findings that calcium signaling mediated by various transmitter receptors downregulates during development in MNTB neurons.
-KW  - medial nucleus of trapezoid body, calcium imaging, neuronal development, glutamate receptors, sound localization circuit
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
-TY  - DATA
-T1  - 'Theta-paced stimulation of the thalamic nucleus reuniens entrains mPFC-HPC oscillations and facilitates the acquisition of extinction memories' data
-AU  - Mourão, Flávio
-AU  - Maren, Stephen
-DO  - 10.48324/DANDI.002092/0.261119.2120
-UR  - https://dandiarchive.org/dandiset/002092/0.261119.2120
-AB  - This dataset contains electrophysiological recordings from the medial prefrontal cortex (both prelimbic and infralimbic cortices) and hippocampus (dorsal CA1 region) in adult Long-Evans rats (n = 8). The medial prefrontal cortex and hippocampus were implanted with 16-channel multielectrode arrays in all animals. The thalamic nucleus reuniens was injected either with an AAV containing the channelrhodopsin (ChR2, n = 4, 1 male and 3 females) or a blank control virus (mCherry, n = 4, 1 male and 3 females), and implanted with a single fiber optic. Recordings from the cortex (2x8 design electrodes) and hippocampus (4x4 design electrodes) took place during a baseline session and extinction learning session while the nucleus reuniens received theta-paced (8-Hz) opto-stimulation. In the analyses, Channel 1 was used as the reference channel. Channels 2-8 corresponded to the infralimbic cortex, Channels 9-16 corresponded to the prelimbic cortex, and Channels 17-32 corresponded to the hippocampus. For details about recording techniques and sessions, please refer to Tuna et al. (2025): https://doi.org/10.1016/j.brs.2025.11.011.
-KW  - electrophysiology 
-KW  - LFP
-KW  - medial prefrontal cortex
-KW  - prelimbic cortex
-KW  - infralimbic cortex
-KW  - hippocampus
-KW  - extinction
-PY  - 2026
-PB  - DANDI Archive
-ER  - 
+{"errors":[{"status":"429","title":"Your request has been rate limited. See https://support.datacite.org/docs/rate-limit."}]}
 
 TY  - DATA
 T1  - Dataset of "Synergistic afferent input and cholinergic neuromodulation can lead to ERK activation in rat olfactory bulb vasopressin cells"
