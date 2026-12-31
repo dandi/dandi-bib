@@ -12185,6 +12185,17 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - VanderHorst Contrasting Walking Styles
+AU  - VanderHorst, Veronique G.
+DO  - 10.48324/DANDI.002010/0.261230.0344
+UR  - https://dandiarchive.org/dandiset/002010/0.261230.0344
+AB  - EMG data from mouse. 
+KW  - Gait, walking, mouse, brainstem
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Microinvasive Probes for Monitoring Electrical and Chemical Neural Activity in Nonhuman Primates
 AU  - Schwerdt, Helen N.
 AU  - Amjad, Usamma
@@ -12747,6 +12758,20 @@ PB  - DANDI Archive
 ER  - 
 
 TY  - DATA
+T1  - Rat Focal Cortical Epilepsy EEG
+AU  - Fletcher, David
+DO  - 10.48324/DANDI.002173/0.261230.1814
+UR  - https://dandiarchive.org/dandiset/002173/0.261230.1814
+AB  - EEG data for validation of FeCl3 model of focal cortical epilepsy
+KW  - rat
+KW  - eeg
+KW  - focal cortical epilepsy
+KW  - ferric chloride
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
 T1  - Ketamine Does Not Rescue Plaque Load Gap Detection in the 5XFAD Mouse Model of Alzheimer’s Disease: Behavior data
 AU  - Wright, Alexa L.
 AU  - Weible, Aldis P.
@@ -12754,6 +12779,16 @@ AU  - Estes, Olivia B
 DO  - 10.48324/DANDI.002175/0.261215.2105
 UR  - https://dandiarchive.org/dandiset/002175/0.261215.2105
 AB  - Gap detection behavior (gap-induced prepulse inhibition of the acoustic startle, GPIAS) from 5XFAD and wild-type littermate mice given ketamine (10 mg/kg i.p.) or saline, as a single injection (Acute) or daily (Chronic), supporting Wright AL, Weible AP, Estes OB, Wehr M (2025) Front Aging Neurosci 17:1505908. Each session has a processed file (trial timing, per-trial startle magnitude and waveforms, %GPIAS per gap duration) and a raw file (continuous 30 kHz piezo signal). Includes all mice in the published analysis; counts may differ from the paper's Methods due to mice excluded for Pde6b genotype. Histology for this study is shared separately in DANDI:002037. 
+PY  - 2026
+PB  - DANDI Archive
+ER  - 
+
+TY  - DATA
+T1  - Chronic Chemogenetic Slow-Wave-Sleep Enhancement in Mice
+AU  - Anaclet, Christelle
+DO  - 10.48324/DANDI.002182/0.261230.2147
+UR  - https://dandiarchive.org/dandiset/002182/0.261230.2147
+AB  - Mice expressing the chemogenetic receptor hM3Dq in parafacial zone GABAergic neurons and control mice were treated daily with chemogenetic ligands for 6 months. EEG and EMG data are included in the NWB files converted from EDF files, that were converted from KISSEICOMTEC_Data_Raw files. Name of the files: "Date(YYMMDD) Mouse1, 2, 3... Experimental condition[Baseline (BL), CNO-DCZ-C21] Time(recording start)".
 PY  - 2026
 PB  - DANDI Archive
 ER  - 
